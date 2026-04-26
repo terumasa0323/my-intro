@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teruma | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar hidden">
+        <div class="nav-content">
+            <a href="#hero" class="logo">teruma.</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#ai">AI & Me</a>
+                <a href="#challenge">Challenge</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero section">
+            <div class="container">
+                <h1 class="hero-title hidden">Hello.<br>I am teruma.</h1>
+                <p class="hero-subtitle hidden">テクノロジーと、修理と、車と。</p>
+                <div class="avatar-container hidden">
+                    <img src="assets/avatar.png" alt="teruma avatar" class="avatar">
+                </div>
+            </div>
+            <div class="scroll-indicator hidden">
+                <span>Scroll</span>
+                <div class="arrow"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title hidden">What I Do</h2>
+                <div class="grid-2">
+                    <div class="card hidden">
+                        <div class="card-icon">🔧</div>
+                        <h3>ジャンク修理</h3>
+                        <p>得意なことはジャンク品の修理です。<br>壊れたものに再び命を吹き込むプロセスに魅力を感じています。（たまに余計に壊してしまうのはご愛嬌です。）</p>
+                    </div>
+                    <div class="card hidden">
+                        <div class="card-icon">🏎️</div>
+                        <h3>車</h3>
+                        <p>興味の尽きない対象は車です。<br>美しいデザインと複雑なメカニズムの融合が、好奇心を刺激してやみません。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ai" class="ai section bg-light">
+            <div class="container text-center">
+                <h2 class="section-title hidden">AI & Me</h2>
+                <div class="ai-content hidden">
+                    <p class="statement">私にとってAIとは、<br><strong>右腕であり、なんでも相談できるパートナー</strong>です。</p>
+                    <p class="description">
+                        それは思考の拡張であり、より高レベルでの思考ができる自分のコピーのような存在。<br>
+                        今後のAIとは、私の思考を一歩上のレベルに引き上げるような、<br>高め合える関係として向き合っていきたいと考えています。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="challenge" class="challenge section">
+            <div class="container">
+                <h2 class="section-title hidden">Next Step</h2>
+                <div class="challenge-content hidden">
+                    <h3 class="vision">Appleのようなアプリを作りたい。</h3>
+                    <p>この授業を通しての挑戦は明確です。<br>技術的な詳細を知らずとも、AIとの対話のみで<br>直感的で美しい開発ができるようになること。</p>
+                    <p class="sub-vision">コードを書かずに、ビジョンを形に。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 teruma. Designed with AI.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
